@@ -1,0 +1,62 @@
+# Compiled executables
+finance_tracker
+test_finance_tracker
+
+# Database files
+*.db
+finance.db
+
+# Build directories
+build/
+cmake-build-*/
+.cmake/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Output directories
+src/output/
+tests/output/
+
+# Dependency directories
+lib/
+deps/
+
+# Generated documentation
+docs/html/
+docs/latex/
+
+# Package files
+*.tar.gz
+*.zip
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root
+.Spotlight-V100
+.Trashes
